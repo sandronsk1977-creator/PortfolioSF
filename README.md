@@ -22,7 +22,7 @@ Atuação em **ITSM, Infraestrutura, Redes, Servidores, Monitoramento, CiberSegu
 
 ---
 
-## 🎓 Formação & Foco
+## 🎓 Formação & Skills
 
 <table>
   <tbody>
