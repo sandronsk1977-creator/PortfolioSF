@@ -9,14 +9,14 @@
   --fio: rgba(255, 255, 255, 0.09);
   --fio-forte: rgba(255, 255, 255, 0.16);
 
-  /* acento: vermelho puro em bloco, como pede a marca */
-  --vermelho: #e8261c;         /* botão, ponto quadrado, card do fecho */
-  --vermelho-texto: #ff4a3d;   /* números, rótulos e palavras em vermelho sobre o preto */
-  --vermelho-sombra: rgba(255, 46, 30, 0.45);
-  --titulo-topo: #c9241b;      /* PORTFÓLIO: vermelho que escurece para baixo */
-  --titulo-pe: #4d0e0b;
-  --card-topo: #8e1a14;        /* card vermelho do Sobre */
-  --card-pe: #4e0e0b;
+  /* acento: azul em bloco */
+  --vermelho: #2d7ff9;         /* botão, ponto quadrado, card do fecho */
+  --vermelho-texto: #5aa2ff;   /* números, rótulos e palavras em azul sobre o preto */
+  --vermelho-sombra: rgba(45, 127, 249, 0.45);
+  --titulo-topo: #2a6fd4;      /* PORTFÓLIO: azul que escurece para baixo */
+  --titulo-pe: #0b2147;
+  --card-topo: #1f5ea8;        /* card azul do Sobre */
+  --card-pe: #0b1d3d;
 
   /* superfícies */
   --cartao: #121010;
