@@ -881,7 +881,18 @@ export function enxame(barra) {
     const cy = scrollY + innerHeight * 0.46;
     const logo = document.createElement('div');
     logo.className = 'enx-logo';
-    logo.innerHTML = '<svg class="marca-sf" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 20H54V32H31V44H50V56H31V68H55V80H18Z M62 44H75V56H62Z M75 20H82V80H75Z"/></svg>';
+    logo.innerHTML = `<svg class="marca-sf" viewBox="0 0 100 100" aria-hidden="true">
+  <text
+    x="50"
+    y="72"
+    text-anchor="middle"
+    font-family="Arial, sans-serif"
+    font-size="65"
+    font-weight="900"
+    font-style="italic"
+    letter-spacing="-5"
+    fill="#ff2424">SF</text>
+</svg>`;
     logo.style.transform = `translate(${cx}px, ${cy}px)`;
     palco.append(logo);
     gsap.fromTo(logo, { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: 'expo.out' });
