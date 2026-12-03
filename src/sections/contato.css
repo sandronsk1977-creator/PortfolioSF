@@ -7,7 +7,7 @@
   inset: 0;
   background:
     radial-gradient(ellipse 40% 50% at 8% 18%, rgba(120, 30, 18, 0.22), transparent 70%),
-    radial-gradient(ellipse 36% 46% at 86% 52%, rgba(30, 80, 160, 0.14), transparent 70%);
+    radial-gradient(ellipse 36% 46% at 86% 52%, rgba(150, 24, 14, 0.14), transparent 70%);
   transition: opacity 1s var(--ease);
 }
 .contato .secao__dentro { position: relative; }
@@ -111,7 +111,7 @@ a.canal:focus-visible { outline-offset: 2px; }
 .replay__play:active { scale: 0.94; }
 .replay__play:focus-visible { outline: 2px solid var(--sel); outline-offset: 4px; }
 @media (hover: hover) and (pointer: fine) {
-  html:not(.rolando) .replay__play:hover { scale: 1.07; background-color: #4a96ff; }
+  html:not(.rolando) .replay__play:hover { scale: 1.07; background-color: #ff3a2e; }
 }
 /* sem os agentes (SEM_AGENTES no index.html, ou movimento reduzido) não há o que remontar: o card troca o replay
    pelo site sob medida, e o play vira a seta para os projetos */
@@ -187,7 +187,7 @@ html.sem-agentes .replay [data-com-agentes] { display: none; }
 .form__enviar svg { width: 18px; height: 18px; }
 .form__enviar:active { scale: 0.97; }
 @media (hover: hover) and (pointer: fine) {
-  .form__enviar:hover { background-color: #4a96ff; }
+  .form__enviar:hover { background-color: #ff3a2e; }
 }
 
 /* rodapé */
