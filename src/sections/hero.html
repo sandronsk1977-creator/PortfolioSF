@@ -1,0 +1,48 @@
+<!-- Hero (uma tela, escala de cena). Cada bloco com data-camada é uma camada que os agentes montam: quadro (o fundo),
+     titulo, texto (digitado), bloco (caixa que aparece; se tiver camadas dentro, só o fundo e a borda dela) e foto.
+     data-parte divide o hero em montagens separadas no celular, onde ele tem mais de uma tela. -->
+<section class="hero" id="topo" data-montagem="hero">
+  <div class="hero__quadro" data-camada="quadro" aria-hidden="true"></div>
+
+  <div class="hero__a" data-parte>
+    <p class="hero__papel">
+      <span class="hero__papel-1" data-camada="texto">Infraestrutura de TI</span>
+      <span class="hero__papel-2" data-camada="texto">Redes · CyberSec · Automação</span>
+    </p>
+    <p class="hero__status" data-camada="texto"><i class="ponto" aria-hidden="true"></i>Disponível para novos projetos</p>
+
+    <p class="hero__titulo" data-camada="titulo" aria-hidden="true"><span>PORTFÓLIO</span></p>
+
+    <div class="hero__esq">
+      <h1 class="hero__quem">
+        <span class="hero__ola" data-camada="texto">Sejam Bem Vindos</span>
+        <span class="hero__nome" data-camada="texto">SANDRO<span class="pq">.</span>FERREIRA</span>
+      </h1>
+      <p class="hero__cargo" data-camada="texto">Infraestrutura, Redes<br />&amp; CyberSec</p>
+      <p class="hero__texto" data-camada="texto">Transformo dados em soluções de infraestrutura. Atuo com monitoramento, redes, segurança e automação para manter ambientes estáveis, observáveis e prontos para crescer.</p>
+      <a class="hero__botao sel" href="#projetos" data-camada="bloco"><span data-camada="texto"><span>Ver projetos</span><svg class="ico" aria-hidden="true"><use href="#u-baixo"/></svg></span></a>
+      <p class="hero__local" data-camada="texto"><svg class="ico" aria-hidden="true"><use href="#u-local"/></svg><span>Remoto · Brasil</span></p>
+    </div>
+  </div>
+
+  <div class="hero__dir" data-parte>
+    <p class="hero__lema">
+      <span class="hero__aster anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-aster"/></svg></span>
+      <span data-camada="texto">Cada alerta visto cedo.<br />Uma parada evitada.</span>
+    </p>
+    <ul class="hero__numeros" data-duplica>
+      <li><strong data-camada="texto">2</strong><span data-camada="texto">Formações<br />CyberSec e MBA GP</span></li>
+      <li><strong data-camada="texto">3</strong><span data-camada="texto">Projetos em<br />destaque aqui</span></li>
+      <li><a class="hero__num-link sel" href="#sobre"><strong data-camada="texto">6</strong><span data-camada="texto">Frentes de<br />atuação<svg class="ico" aria-hidden="true"><use href="#u-ne"/></svg></span></a></li>
+    </ul>
+  </div>
+
+  <div class="hero__pe" data-parte>
+    <a class="hero__caso sel" href="#projetos">
+      <span class="hero__play anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-play"/></svg></span>
+      <span data-camada="texto">Ver projetos em destaque</span>
+      <span class="hero__caso-tipo" data-camada="texto">Infra · Redes · CyberSec</span>
+    </a>
+    <p class="hero__anos" data-camada="texto">Projetos selecionados / 2024–2026</p>
+  </div>
+</section>

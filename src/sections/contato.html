@@ -1,0 +1,65 @@
+<!-- 04 Contato: o fecho. Título e chamada à esquerda, canais no meio, o card inclinado do replay à direita (o play monta
+     a página de novo; sem os agentes, SEM_AGENTES no index.html, o card fala do site sob medida e a seta leva aos
+     projetos: os data-com-agentes saem e os data-sem-agentes entram, contato.css); embaixo, o formulário em sanfona e o rodapé. Quando termina de montar (data-fecho), os agentes
+     entram numa fila que passeia solta pela tela, longe da copy. -->
+<section class="secao contato" id="contato" data-montagem="contato" data-reforco="1" data-fecho>
+  <div class="contato__quadro" data-camada="quadro" aria-hidden="true"></div>
+  <div class="secao__dentro">
+    <div class="contato__grade">
+      <div class="contato__chamada">
+        <span class="secao__rotulo" data-camada="texto">04 / Seu próximo projeto</span>
+        <h2 class="titulo-cond contato__titulo"><span data-camada="texto" data-ajusta="-52,0">Vamos colocar</span><br /><span data-camada="texto">no ar<span class="pq">.</span></span></h2>
+        <p class="contato__texto" data-camada="texto">Tem um ambiente para monitorar, uma rede para organizar ou um processo para automatizar? Me chama e a gente desenha o próximo passo.</p>
+        <a class="contato__cta" href="https://wa.me/5562984498565?text=Ol%C3%A1%20Sandro%2C%20vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">
+          <span class="anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-ne"/></svg></span>
+          <span data-camada="texto">Chamar no WhatsApp</span>
+        </a>
+      </div>
+
+      <ul class="contato__canais" data-duplica>
+        <li><a class="canal" href="https://wa.me/5562984498565?text=Ol%C3%A1%20Sandro%2C%20vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener"><span class="anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-zap"/></svg></span><span class="canal__txt"><span data-camada="texto">WhatsApp</span><strong data-camada="texto">Mensagem direta</strong></span><svg class="ico canal__seta" aria-hidden="true"><use href="#u-ne"/></svg></a></li>
+        <li><a class="canal" href="mailto:sandro.ferreirafg@outlook.com"><span class="anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-email"/></svg></span><span class="canal__txt"><span data-camada="texto">E-mail</span><strong data-camada="texto">sandro.ferreirafg@outlook.com</strong></span><svg class="ico canal__seta" aria-hidden="true"><use href="#u-ne"/></svg></a></li>
+        <li><a class="canal" href="https://www.linkedin.com/in/sandro-ferreira-5816b4284/" target="_blank" rel="noopener"><span class="anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-linkedin"/></svg></span><span class="canal__txt"><span data-camada="texto">LinkedIn</span><strong data-camada="texto">/in/sandro-ferreira-5816b4284</strong></span><svg class="ico canal__seta" aria-hidden="true"><use href="#u-ne"/></svg></a></li>
+        <li><a class="canal" href="https://github.com/sandronsk1977-creator/" target="_blank" rel="noopener"><span class="anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-github"/></svg></span><span class="canal__txt"><span data-camada="texto">GitHub</span><strong data-camada="texto">sandronsk1977-creator</strong></span><svg class="ico canal__seta" aria-hidden="true"><use href="#u-ne"/></svg></a></li>
+        <li><a class="canal" href="https://projetosdisruptivos.com.br/" target="_blank" rel="noopener"><span class="anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-globo"/></svg></span><span class="canal__txt"><span data-camada="texto">Site</span><strong data-camada="texto">projetosdisruptivos.com.br</strong></span><svg class="ico canal__seta" aria-hidden="true"><use href="#u-ne"/></svg></a></li>
+        <li><p class="canal"><span class="anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-local"/></svg></span><span class="canal__txt"><span data-camada="texto">Onde</span><strong data-camada="texto">Remoto, Brasil</strong></span></p></li>
+      </ul>
+
+      <figure class="replay" data-alvo>
+        <div class="replay__card" data-camada="bloco">
+          <span class="replay__marca" data-camada="texto">Sandro Ferreira</span>
+          <span class="replay__tipo" data-camada="texto" data-com-agentes>Replay</span>
+          <span class="replay__tipo" data-sem-agentes>No ar</span>
+          <p class="replay__grande" data-com-agentes><span data-camada="texto">Veja</span><br /><span class="vermelho" data-camada="texto">ao vivo.</span></p>
+          <p class="replay__grande" data-sem-agentes><span>Sob medida</span><br /><span class="vermelho">e no ar.</span></p>
+          <button class="replay__play" type="button" aria-label="Montar a página de novo" data-camada="bloco" data-com-agentes><svg class="ico" aria-hidden="true"><use href="#u-play"/></svg></button>
+          <a class="replay__play" href="#projetos" aria-label="Ver os projetos" data-sem-agentes><svg class="ico" aria-hidden="true"><use href="#u-ne"/></svg></a>
+        </div>
+
+        <figcaption class="replay__legenda" data-sem-agentes>Esta página · feita sob medida</figcaption>
+      </figure>
+    </div>
+
+    <details class="form">
+      <summary class="form__cab"><span data-camada="texto">Me conta do seu projeto</span><i class="sanfona__sinal" aria-hidden="true"></i></summary>
+      <form class="form__corpo" action="mailto:sandro.ferreirafg@outlook.com" method="post" enctype="text/plain">
+        <label><span>Nome</span><input name="nome" type="text" autocomplete="name" required /></label>
+        <label><span>E-mail</span><input name="email" type="email" autocomplete="email" required /></label>
+        <label class="form__largo"><span>O que você precisa resolver?</span><textarea name="mensagem" rows="3" required></textarea></label>
+        <button class="form__enviar" type="submit">Mandar <svg class="ico" aria-hidden="true"><use href="#u-dir"/></svg></button>
+      </form>
+    </details>
+  </div>
+
+  <footer class="rodape">
+    <a class="rodape__marca sel" href="#topo" data-camada="texto">SANDRO<span class="pq">.</span>FERREIRA</a>
+    <p class="rodape__texto" data-camada="texto">© 2026 Sandro Ferreira · Transformando dados em soluções.</p>
+    <ul class="rodape__links">
+      <li><a class="sel" href="https://github.com/sandronsk1977-creator/" target="_blank" rel="noopener" aria-label="GitHub" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-github"/></svg></a></li>
+      <li><a class="sel" href="https://www.linkedin.com/in/sandro-ferreira-5816b4284/" target="_blank" rel="noopener" aria-label="LinkedIn" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-linkedin"/></svg></a></li>
+      <li><a class="sel" href="https://wa.me/5562984498565?text=Ol%C3%A1%20Sandro%2C%20vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener" aria-label="WhatsApp" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-zap"/></svg></a></li>
+      <li><a class="sel" href="#topo" aria-label="Voltar ao topo" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-topo"/></svg></a></li>
+    </ul>
+  </footer>
+  <p class="sr-only" aria-live="polite" data-aviso></p>
+</section>

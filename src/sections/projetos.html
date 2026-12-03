@@ -1,0 +1,96 @@
+<!-- 01 Projetos: cabeçalho, filtro em abas com busca, três cards (print, número vermelho, nome, categoria/ano) e a
+     faixa das ferramentas. Os cards montam em paralelo; depois um agente testa o filtro. -->
+<section class="secao projetos" id="projetos" data-montagem="projetos" data-reforco="4">
+  <div class="secao__dentro">
+    <div class="secao__topo">
+      <div>
+        <span class="secao__rotulo" data-camada="texto">01 / Projetos selecionados</span>
+        <h2 class="titulo-grot" data-camada="texto" data-ajusta="64,0">Soluções que saem do papel<span class="pq">.</span></h2>
+      </div>
+      <a class="link-seta sel" href="#contato" data-camada="texto"><span>Vamos conversar</span> <svg class="ico" aria-hidden="true"><use href="#u-dir"/></svg></a>
+    </div>
+
+    <div class="projetos__barra">
+      <div class="abas filtro" role="group" aria-label="Filtrar projetos" data-teste="1,0">
+        <button class="aba" type="button" data-filtro="todos" aria-pressed="true" data-camada="texto">Todos</button>
+        <button class="aba" type="button" data-filtro="monitoramento" aria-pressed="false" data-camada="texto">Monitoramento</button>
+        <button class="aba" type="button" data-filtro="redes" aria-pressed="false" data-camada="texto">Redes</button>
+        <button class="aba" type="button" data-filtro="seguranca" aria-pressed="false" data-camada="texto">Segurança</button>
+      </div>
+      <label class="busca">
+        <svg class="ico" aria-hidden="true"><use href="#u-busca"/></svg>
+        <span class="busca__rotulo" data-camada="texto">Buscar</span>
+        <input class="busca__campo" type="search" placeholder="Nome ou categoria" autocomplete="off" data-camada="bloco" />
+      </label>
+    </div>
+
+    <ul class="projetos__grade" data-duplica>
+      <li class="projeto" data-tipo="monitoramento" data-busca="portal itsm monitoramento zabbix grafana noc active directory ad">
+        <a class="projeto__link" href="https://github.com/sandronsk1977-creator/" target="_blank" rel="noopener">
+          <span class="projeto__img" data-camada="foto"><img src="/img/itsm-portal.webp" width="1280" height="800" alt="Portal de Monitoramento ITSM com visão operacional integrada" loading="lazy" decoding="async" /></span>
+          <span class="projeto__etiqueta" data-camada="texto">Portal</span>
+          <span class="projeto__pe" data-camada="bloco">
+            <strong class="projeto__num" data-camada="texto">01</strong>
+            <span class="projeto__nome" data-camada="texto">Portal ITSM</span>
+            <span class="projeto__meta" data-camada="texto">Monitoramento / 2025</span>
+            <svg class="ico projeto__seta" aria-hidden="true"><use href="#u-ne"/></svg>
+          </span>
+        </a>
+      </li>
+      <li class="projeto" data-tipo="seguranca" data-busca="sf cyber academia segurança redes laboratório vulnerabilidades">
+        <a class="projeto__link" href="https://sfcyber.projetosdisruptivos.com.br/" target="_blank" rel="noopener">
+          <span class="projeto__img" data-camada="foto"><img src="/img/sf-cyber.webp" width="1280" height="800" alt="SF Cyber Academia Digital com laboratório prático de segurança" loading="lazy" decoding="async" /></span>
+          <span class="projeto__etiqueta" data-camada="texto">Plataforma</span>
+          <span class="projeto__pe" data-camada="bloco">
+            <strong class="projeto__num" data-camada="texto">02</strong>
+            <span class="projeto__nome" data-camada="texto">SF Cyber</span>
+            <span class="projeto__meta" data-camada="texto">Segurança / 2025</span>
+            <svg class="ico projeto__seta" aria-hidden="true"><use href="#u-ne"/></svg>
+          </span>
+        </a>
+      </li>
+      <li class="projeto" data-tipo="redes" data-busca="lab vlan redes cisco dhcp routing inter-vlan laboratório">
+        <a class="projeto__link" href="https://desafiovlan.projetosdisruptivos.com.br/" target="_blank" rel="noopener">
+          <span class="projeto__img" data-camada="foto"><img src="/img/lab-vlan.webp" width="1280" height="800" alt="Laboratório VLAN com topologia de rede segmentada" loading="lazy" decoding="async" /></span>
+          <span class="projeto__etiqueta" data-camada="texto">Laboratório</span>
+          <span class="projeto__pe" data-camada="bloco">
+            <strong class="projeto__num" data-camada="texto">03</strong>
+            <span class="projeto__nome" data-camada="texto">Lab VLAN</span>
+            <span class="projeto__meta" data-camada="texto">Redes / 2025</span>
+            <svg class="ico projeto__seta" aria-hidden="true"><use href="#u-ne"/></svg>
+          </span>
+        </a>
+      </li>
+    </ul>
+    <p class="projetos__vazio" hidden>Nenhum projeto com esse nome. <button type="button" class="projetos__limpa">Limpar a busca</button></p>
+  </div>
+
+  <!-- ferramentas: faixa que corre sozinha (pausa, setas) e "ver todas" abre a grade com os nomes -->
+  <div class="secao__dentro ferramentas" data-montagem="ferramentas">
+    <div class="ferramentas__topo">
+      <p class="ferramentas__titulo"><span data-camada="texto">No dia a dia</span><strong data-camada="texto">Ferramentas e tecnologias.</strong></p>
+      <div class="ferramentas__ctl">
+        <button class="ferramentas__todas" type="button" aria-expanded="false" data-camada="texto"><span class="ferramentas__todas-t">Ver todas (12)</span> <svg class="ico" aria-hidden="true"><use href="#u-mais"/></svg></button>
+        <button class="ferramentas__btn ferramentas__pausa" type="button" aria-label="Pausar a faixa" aria-pressed="false" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-pausa"/></svg></button>
+        <button class="ferramentas__btn" type="button" aria-label="Voltar" data-passo="-1" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-esq-v"/></svg></button>
+        <button class="ferramentas__btn" type="button" aria-label="Avançar" data-passo="1" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-dir-v"/></svg></button>
+      </div>
+    </div>
+    <div class="ferramentas__janela">
+      <ul class="ferramentas__trilho">
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-python"/></svg><span>Python</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-docker"/></svg><span>Docker</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-postgresql"/></svg><span>Postgres</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-n8n"/></svg><span>n8n</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-claude"/></svg><span>Claude</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-typescript"/></svg><span>TypeScript</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-supabase"/></svg><span>Supabase</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-fastapi"/></svg><span>FastAPI</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-redis"/></svg><span>Redis</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-langchain"/></svg><span>LangChain</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-nodedotjs"/></svg><span>Node.js</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span>WhatsApp API</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
