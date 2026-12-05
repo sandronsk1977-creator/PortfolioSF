@@ -76,7 +76,6 @@ export function enxame(barra) {
   let fila = [];
   let grupos = [];
   let feitas = 0;
-  let introViva = false;
   let primeiraLeva = false;
   let base = 1;
   let turbo = 1;
@@ -158,7 +157,7 @@ export function enxame(barra) {
   function fimDoGrupo(g) {
     g.estado = 'pronta';
     fila = fila.filter((t) => t.g !== g);
-    if (turbo !== 1 && !introViva && !grupos.some((x) => x.inicial && x.estado === 'montando')) { turbo = 1; aplicaVel(); }
+    if (turbo !== 1 && !grupos.some((x) => x.inicial && x.estado === 'montando')) { turbo = 1; aplicaVel(); }
     if (!g.forcado) {
       // montou na frente de quem vê: um agente testa os componentes; no contato, todos se juntam no botão
       for (const el of g.el.querySelectorAll('[data-teste]')) {
@@ -858,7 +857,7 @@ export function enxame(barra) {
     }
   }
 
-  // ---------- abertura: os agentes chegam e rodeiam o símbolo enquanto a página carrega ----------
+  // ---------- abertura: recursos prontos antes de os agentes montarem a página ----------
   function carregado() {
     const fontes = document.fonts
       ? Promise.all([
@@ -870,65 +869,6 @@ export function enxame(barra) {
       : Promise.resolve();
     const imgs = [...document.querySelectorAll('.hero img')].map((img) => (img.decode ? img.decode().catch(() => {}) : Promise.resolve()));
     return Promise.all([fontes, ...imgs]).catch(() => {});
-  }
-
-  async function intro(gen) {
-    introViva = true;
-    relogioLiga();
-    barra.estado('escaneando');
-    barra.scan(0);
-    const cx = scrollX + innerWidth / 2;
-    const cy = scrollY + innerHeight * 0.46;
-    const logo = document.createElement('div');
-    logo.className = 'enx-logo';
-    logo.innerHTML = `<svg class="marca-sf" viewBox="0 0 100 100" aria-hidden="true">
-  <text
-    x="50"
-    y="72"
-    text-anchor="middle"
-    font-family="Arial, sans-serif"
-    font-size="65"
-    font-weight="900"
-    font-style="italic"
-    letter-spacing="-5"
-    style="fill:#ff2424">SF</text>
-</svg><span class="enx-logo-nome" aria-hidden="true">PRAXIS</span>`;
-    logo.style.transform = `translate(${cx}px, ${cy}px)`;
-    palco.append(logo);
-    gsap.fromTo(logo, { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: 'expo.out' });
-
-    const R = Math.hypot(innerWidth, innerHeight) * 0.62;
-    const esc = Math.min(1, innerWidth / 1440 + 0.2);
-    const slots = ags.map((a, i) => {
-      const ang = Math.random() * Math.PI * 2;
-      a.x = cx + Math.cos(ang) * R;
-      a.y = cy + Math.sin(ang) * R;
-      return { th: (i / ags.length) * Math.PI * 2 + rand(-0.3, 0.3), r: rand(70, 150) * esc, w: rand(0.6, 1.2), fase: rand(0, 6) };
-    });
-    let t = 0;
-    const tick = (_, dt) => {
-      const k = gsap.globalTimeline.timeScale();
-      const s = (dt / 1000) * k;
-      t += s;
-      const f = 1 - Math.exp(-s * 3.2);
-      ags.forEach((a, i) => {
-        const sl = slots[i];
-        const ang = sl.th + sl.w * t;
-        const rr = sl.r + 16 * Math.sin(t * 1.7 + sl.fase);
-        a.x += (cx + Math.cos(ang) * rr - a.x) * f;
-        a.y += (cy + Math.sin(ang) * rr * 0.8 - a.y) * f;
-      });
-    };
-    gsap.ticker.add(tick);
-    const scan = { p: 0 };
-    gsap.to(scan, { p: 0.85, duration: 1.6, ease: 'power1.inOut', onUpdate: () => barra.scan(scan.p) });
-    await Promise.race([Promise.all([espera(1.8), carregado()]), espera(5)]);
-    gsap.ticker.remove(tick);
-    if (gen !== geracao) return;
-    await anima(scan, { p: 1, duration: 0.2, onUpdate: () => barra.scan(scan.p) });
-    gsap.to(logo, { opacity: 0, scale: 0.92, duration: 0.3, ease: 'power1.out', onComplete: () => logo.remove(), onInterrupt: () => logo.remove() });
-    barra.estado('montando');
-    introViva = false;
   }
 
   // ---------- montagens entram e saem da tela ----------
@@ -948,7 +888,9 @@ export function enxame(barra) {
   async function inicio() {
     const gen = geracao;
     montaGrupos();
-    await intro(gen);
+    barra.estado('montando');
+    // a tela de carregamento já segurou a página: aqui só garante fontes/imagens antes de medir as caixas
+    await Promise.race([carregado(), espera(2)]);
     if (gen !== geracao) return;
     primeiraLeva = true;
     observa();
@@ -961,7 +903,7 @@ export function enxame(barra) {
   addEventListener('scroll', () => {
     if (testes.length && testeLivre()) avisa();
     if (emTour || rolagemPropria) return;
-    if ((introViva || grupos.some((g) => g.inicial && g.estado === 'montando')) && turbo === 1) { turbo = 5; aplicaVel(); }
+    if (grupos.some((g) => g.inicial && g.estado === 'montando') && turbo === 1) { turbo = 5; aplicaVel(); }
   }, { passive: true });
 
   let largura = innerWidth;
@@ -1012,7 +954,7 @@ export function enxame(barra) {
     barra.tour(true);
     const gen = geracao;
     while (emTour && gen === geracao) {
-      while (emTour && gen === geracao && (introViva || testeLivre() || testando || grupos.some((g) => g.estado === 'montando'))) {
+      while (emTour && gen === geracao && (testeLivre() || testando || grupos.some((g) => g.estado === 'montando'))) {
         await Promise.race([novidade, espera(0.3)]);
       }
       if (!emTour || gen !== geracao) break;
@@ -1052,7 +994,7 @@ export function enxame(barra) {
     ioEntra?.disconnect();
     ioSai?.disconnect();
     tiraFantasmas();
-    palco.querySelectorAll('.cx, .caret, .clique, .enx-logo, .guia').forEach((e) => e.remove());
+    palco.querySelectorAll('.cx, .caret, .clique, .guia').forEach((e) => e.remove());
     limpaEtiquetas();
     document.querySelectorAll('.cx__fill').forEach((e) => e.remove());
     for (const c of camadas) {

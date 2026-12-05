@@ -1,6 +1,6 @@
 // Tela de carregamento: progresso curto com cara de terminal antes de liberar a montagem da página.
 // Devolve uma Promise que resolve quando o painel sai da frente — aí o enxame pode começar.
-const DURACAO = 3000; // ms de progresso (o fade de saída corre depois, no CSS)
+const DURACAO = 5000; // ms de progresso (o fade de saída corre depois, no CSS)
 const SAIDA = 560;    // ms do fade, com folga sobre a transição de .loader--fim
 
 const ETAPAS = [
@@ -26,6 +26,7 @@ export function loader() {
   const raiz = document.documentElement;
   const anterior = raiz.style.overflow;
   raiz.style.overflow = 'hidden';
+  window.__loaderAtivo = true;
 
   let etapaAtual = -1;
   let terminou = false;
@@ -47,6 +48,7 @@ export function loader() {
       setTimeout(() => {
         tela.hidden = true;
         raiz.style.overflow = anterior;
+        window.__loaderAtivo = false;
         resolve();
       }, SAIDA);
     }

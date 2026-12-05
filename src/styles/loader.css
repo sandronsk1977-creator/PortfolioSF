@@ -42,10 +42,6 @@
   font: 400 26px / 1 var(--display);
   letter-spacing: 0.06em;
   color: #fff;
-  text-shadow:
-    0 0 4px #fff,
-    0 0 12px rgba(255, 255, 255, 0.8),
-    0 0 22px rgba(255, 255, 255, 0.45);
 }
 
 .loader__titulo {

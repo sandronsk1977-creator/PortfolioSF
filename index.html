@@ -34,7 +34,7 @@
         r.classList.add('js', pronto ? 'pronto' : 'monta');
         if (SEM_AGENTES) r.classList.add('sem-agentes');
         if (matchMedia('(hover: none)').matches) r.classList.add('toque');
-        if (!pronto) setTimeout(function () { if (!window.__enxame) { r.classList.remove('monta'); r.classList.add('pronto'); } }, 5000);
+        if (!pronto) setTimeout(function () { if (!window.__enxame && !window.__loaderAtivo) { r.classList.remove('monta'); r.classList.add('pronto'); } }, 5000);
       })();
     </script>
   </head>
@@ -61,8 +61,8 @@
       // fallback: se o módulo não rodar, a tela de carregamento não prende a página.
       setTimeout(function () {
         var l = document.getElementById('loader');
-        if (l) l.hidden = true;
-      }, 7000);
+        if (l && !window.__loaderAtivo) l.hidden = true;
+      }, 9000);
     </script>
 
     <!-- @secao icones -->
