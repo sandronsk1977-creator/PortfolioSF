@@ -36,12 +36,18 @@
 }
 .loader__nome {
   margin: 0;
-  font: 400 clamp(17px, 4.8vw, 27px) / 1.05 var(--display);
+  font: 400 clamp(26px, 7vw, 44px) / 1.02 var(--display);
   letter-spacing: 0.01em;
-  color: #fff;
+  color: #ff2424;
   white-space: nowrap;
 }
-.loader__nome-sf,
+.loader__agente {
+  margin: 0;
+  font: 400 clamp(13px, 3.4vw, 17px) / 1.2 var(--display);
+  letter-spacing: 0.05em;
+  color: var(--texto-2);
+  white-space: nowrap;
+}
 .loader__traco { color: #ff2424; }
 .loader__praxis {
   margin: 0;
