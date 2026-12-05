@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
@@ -41,7 +41,45 @@
   <body>
     <!-- Tela de carregamento: progresso curto antes de liberar a montagem da página. -->
     <div class="loader" id="loader" role="status" aria-label="Carregando o portfólio">
+      <div class="loader__fx" aria-hidden="true">
+        <div class="loader__grid"></div>
+        <div class="loader__scan"></div>
+        <div class="loader__radar">
+          <span class="loader__ring loader__ring--a"></span>
+          <span class="loader__ring loader__ring--b"></span>
+          <span class="loader__ring loader__ring--c"></span>
+          <span class="loader__sweep"></span>
+        </div>
+        <div class="loader__telemetry loader__telemetry--l">
+          <span>NET.MONITOR <b class="ok">ONLINE</b></span>
+          <span>ZABBIX <b class="ok">SYNC</b></span>
+          <span>GRAFANA <b class="ok">LIVE</b></span>
+          <span>FIREWALL <b class="warn">WATCH</b></span>
+          <span>SSH <b class="ok">SECURE</b></span>
+          <span>BACKUP <b class="ok">OK</b></span>
+        </div>
+        <div class="loader__telemetry loader__telemetry--r">
+          <span>THREAT.SCAN <b class="ok">CLEAN</b></span>
+          <span>VLAN <b class="ok">SEGMENTED</b></span>
+          <span>AUTH <b class="ok">MFA</b></span>
+          <span>LOGS <b class="ok">COLLECTING</b></span>
+          <span>UPTIME <b class="ok">99.9%</b></span>
+          <span>AGENT <b class="ok">READY</b></span>
+        </div>
+        <div class="loader__corners">
+          <span class="loader__corner loader__corner--tl"></span>
+          <span class="loader__corner loader__corner--tr"></span>
+          <span class="loader__corner loader__corner--bl"></span>
+          <span class="loader__corner loader__corner--br"></span>
+        </div>
+      </div>
+
       <div class="loader__painel">
+        <div class="loader__hudtop" aria-hidden="true">
+          <span class="loader__huddot"></span>
+          <span class="loader__hudlabel">SOC / NOC CONSOLE</span>
+          <span class="loader__hudtime" id="loaderTime">00:00:00</span>
+        </div>
         <div class="loader__marca" aria-hidden="true">
           <p class="loader__nome">Sandro Ferreira</p>
           <p class="loader__agente">SF Agent v1.2 <span class="loader__traco">-</span> Portfólio</p>
