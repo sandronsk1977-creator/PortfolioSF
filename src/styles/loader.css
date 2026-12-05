@@ -1,4 +1,4 @@
-﻿/* Tela de carregamento: SOC/NOC vibe, progresso antes da montagem da página. */
+/* Tela de carregamento: SOC/NOC vibe, progresso antes da montagem da página. */
 .loader {
   position: fixed;
   inset: 0;
@@ -116,6 +116,8 @@
 .loader__telemetry b { margin-left: 8px; font-weight: 700; }
 .loader__telemetry--r b { margin-left: 0; margin-right: 8px; }
 .loader__telemetry .ok { color: #ff5a4f; }
+.loader__telemetry .online { color: #39ff7a; text-shadow: 0 0 10px rgba(57,255,122,0.65); animation: loader-online 1.1s ease-in-out infinite; }
+@keyframes loader-online { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
 .loader__telemetry .warn { color: #ffb0a8; }
 
 /* corners */
@@ -289,5 +291,5 @@
   .loader__hudlabel { font-size: 9px; letter-spacing: 0.1em; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .loader__log::after, .loader__sweep, .loader__scan, .loader__huddot { animation: none; }
+  .loader__log::after, .loader__sweep, .loader__scan, .loader__huddot, .loader__telemetry .online { animation: none; }
 }
