@@ -39,6 +39,32 @@
     </script>
   </head>
   <body>
+    <!-- Tela de carregamento: progresso curto antes de liberar a montagem da página. -->
+    <div class="loader" id="loader" role="status" aria-label="Carregando o portfólio">
+      <div class="loader__painel">
+        <div class="loader__marca" aria-hidden="true">
+          <svg class="loader__sf" viewBox="0 0 100 100">
+            <text x="50" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="65" font-weight="900" font-style="italic" letter-spacing="-5">SF</text>
+          </svg>
+          <span class="loader__praxis">PRAXIS</span>
+        </div>
+        <p class="loader__titulo">Inicializando sistema</p>
+        <div class="loader__trilho" aria-hidden="true"><span class="loader__barra" id="loaderBarra"></span></div>
+        <div class="loader__linha">
+          <span class="loader__pct" id="loaderPct" aria-hidden="true">000%</span>
+          <span class="loader__status" id="loaderStatus">verificando módulos</span>
+        </div>
+        <p class="loader__log" id="loaderLog">&gt; boot: infraestrutura, redes, cybersec</p>
+      </div>
+    </div>
+    <script>
+      // fallback: se o módulo não rodar, a tela de carregamento não prende a página.
+      setTimeout(function () {
+        var l = document.getElementById('loader');
+        if (l) l.hidden = true;
+      }, 7000);
+    </script>
+
     <!-- @secao icones -->
     <!-- @secao nav -->
     <main>
