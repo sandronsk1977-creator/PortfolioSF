@@ -891,8 +891,8 @@ export function enxame(barra) {
     font-weight="900"
     font-style="italic"
     letter-spacing="-5"
-    fill="#ff2424">SF</text>
-</svg>`;
+    style="fill:#fff">SF</text>
+</svg><span class="enx-logo-nome" aria-hidden="true">PRAXIS</span>`;
     logo.style.transform = `translate(${cx}px, ${cy}px)`;
     palco.append(logo);
     gsap.fromTo(logo, { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: 'expo.out' });
