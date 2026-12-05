@@ -891,7 +891,7 @@ export function enxame(barra) {
     font-weight="900"
     font-style="italic"
     letter-spacing="-5"
-    style="fill:#fff">SF</text>
+    style="fill:#ff2424">SF</text>
 </svg><span class="enx-logo-nome" aria-hidden="true">PRAXIS</span>`;
     logo.style.transform = `translate(${cx}px, ${cy}px)`;
     palco.append(logo);
