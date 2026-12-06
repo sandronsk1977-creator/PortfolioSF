@@ -17,5 +17,14 @@ const secoes = () => ({
 
 export default defineConfig({
   plugins: [secoes()],
-  build: { target: 'es2022', assetsInlineLimit: 0 },
+  build: {
+    target: 'es2022',
+    assetsInlineLimit: 0,
+    rollupOptions: {
+      input: {
+        main: resolve(import.meta.dirname, 'index.html'),
+        painel: resolve(import.meta.dirname, 'painel.html'),
+      },
+    },
+  },
 });
