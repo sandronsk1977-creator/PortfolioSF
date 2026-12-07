@@ -1,5 +1,5 @@
-// Os agentes: cursores coloridos de um editor multiplayer. Cada um tem uma posição no documento (x, y), um modo
-// (seta, mira ou texto) e anda em curva até onde vai trabalhar. Um ticker só desenha todos.
+// Os agentes: robozinhos coloridos de um editor multiplayer. Cada um tem uma posição no documento (x, y), um modo
+// (parado, mira ou texto) e anda em curva até onde vai trabalhar. Um ticker só desenha todos.
 import { gsap } from 'gsap';
 
 export const CORES = [
@@ -11,15 +11,40 @@ export const CORES = [
   '#ffcf8a', '#c8b8ff', '#d8f09a', '#ffbfa0',
 ];
 
+// robozinho com tela no rosto (olhos e boca em LED), orelhas, braços e duas rodinhas; o anel de mira aparece
+// quando ele desenha uma caixa. As rodas ficam no ponto (x, y) do agente.
 const SVG = `
-<svg class="ag__seta" viewBox="0 0 20 20"><path d="M3.6 2.4 17.4 8.7c.8.36.75 1.05-.08 1.3l-5.9 1.75-1.9 6.1c-.25.82-.95.85-1.3.06z"/></svg>
-<svg class="ag__mira" viewBox="0 0 20 20"><path class="f" d="M10 3v14M3 10h14"/><path d="M10 3v14M3 10h14"/></svg>
-<svg class="ag__ibeam" viewBox="0 0 20 20"><path class="f" d="M7.2 2.8h5.6M10 2.8v14.4M7.2 17.2h5.6"/><path d="M7.2 2.8h5.6M10 2.8v14.4M7.2 17.2h5.6"/></svg>`;
+<svg class="ag__mira" viewBox="0 0 40 40" aria-hidden="true">
+  <path class="f" d="M20 4v6M20 30v6M4 20h6M30 20h6"/>
+  <path d="M20 4v6M20 30v6M4 20h6M30 20h6"/>
+</svg>
+<svg class="ag__robo" viewBox="0 0 28 29" aria-hidden="true">
+  <path class="ag__antena" d="M14 1.8v2.7"/>
+  <circle class="ag__antena-bola" cx="14" cy="1.5" r="1.05"/>
+  <rect class="ag__orelha" x="3.4" y="8.2" width="2.2" height="3.6" rx="1.1"/>
+  <rect class="ag__orelha" x="22.4" y="8.2" width="2.2" height="3.6" rx="1.1"/>
+  <rect class="ag__cabeca" x="5.4" y="4.5" width="17.2" height="10.6" rx="3.2"/>
+  <rect class="ag__tela" x="8" y="6.5" width="12" height="6.5" rx="1.6"/>
+  <rect class="ag__olho" x="10" y="8.3" width="2.3" height="2.3" rx=".8"/>
+  <rect class="ag__olho" x="15.7" y="8.3" width="2.3" height="2.3" rx=".8"/>
+  <rect class="ag__boca" x="12" y="11.3" width="4" height=".9" rx=".45"/>
+  <rect class="ag__pescoco" x="12.3" y="15.1" width="3.4" height="1.5" rx=".6"/>
+  <rect class="ag__braco" x="6.2" y="16.4" width="2.2" height="4.6" rx="1.1"/>
+  <rect class="ag__braco" x="19.6" y="16.4" width="2.2" height="4.6" rx="1.1"/>
+  <rect class="ag__corpo" x="8.4" y="15.9" width="11.2" height="5.9" rx="2"/>
+  <rect class="ag__painel" x="11.2" y="17.3" width="5.6" height="2.7" rx=".9"/>
+  <circle class="ag__luz" cx="14" cy="18.65" r=".75"/>
+  <circle class="ag__roda" cx="10.4" cy="24.1" r="2.35"/>
+  <circle class="ag__roda" cx="17.6" cy="24.1" r="2.35"/>
+  <circle class="ag__cubo" cx="10.4" cy="24.1" r=".85"/>
+  <circle class="ag__cubo" cx="17.6" cy="24.1" r=".85"/>
+</svg>`;
 
 export function novoAgente(i, palco) {
   const el = document.createElement('div');
   el.className = 'ag';
   el.style.setProperty('--c', CORES[i % CORES.length]);
+  el.style.setProperty('--n', i);
   el.innerHTML = SVG;
   palco.append(el);
   return { i, el, cor: CORES[i % CORES.length], x: -200, y: -200, rx: NaN, ry: NaN, modo: 'seta', mov: null };
