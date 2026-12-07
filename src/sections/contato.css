@@ -6,8 +6,8 @@
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse 40% 50% at 8% 18%, rgba(10, 92, 255, 0.24), transparent 70%),
-    radial-gradient(ellipse 36% 46% at 86% 52%, rgba(10, 92, 255, 0.18), transparent 70%);
+    radial-gradient(ellipse 40% 50% at 8% 18%, rgba(21, 70, 201, 0.22), transparent 70%),
+    radial-gradient(ellipse 36% 46% at 86% 52%, rgba(21, 70, 201, 0.16), transparent 70%);
   transition: opacity 1s var(--ease);
 }
 .contato .secao__dentro { position: relative; }
@@ -104,14 +104,14 @@ a.canal:focus-visible { outline-offset: 2px; }
   border-radius: 50%;
   background-color: var(--vermelho);
   color: var(--branco);
-  box-shadow: 0 8px 24px rgba(10, 92, 255, 0.5);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
   transition: scale 0.2s var(--ease), background-color var(--t-micro) var(--ease);
 }
 .replay__play svg { width: 26px; height: 26px; translate: 2px 0; }
 .replay__play:active { scale: 0.94; }
 .replay__play:focus-visible { outline: 2px solid var(--sel); outline-offset: 4px; }
 @media (hover: hover) and (pointer: fine) {
-  html:not(.rolando) .replay__play:hover { scale: 1.07; background-color: #2f7bff; }
+  html:not(.rolando) .replay__play:hover { scale: 1.07; background-color: #2f6fe8; }
 }
 /* sem os agentes (SEM_AGENTES no index.html, ou movimento reduzido) não há o que remontar: o card troca o replay
    pelo site sob medida, e o play vira a seta para os projetos */
@@ -187,7 +187,7 @@ html.sem-agentes .replay [data-com-agentes] { display: none; }
 .form__enviar svg { width: 18px; height: 18px; }
 .form__enviar:active { scale: 0.97; }
 @media (hover: hover) and (pointer: fine) {
-  .form__enviar:hover { background-color: #2f7bff; }
+  .form__enviar:hover { background-color: #2f6fe8; }
 }
 
 /* rodapé */

@@ -4,7 +4,7 @@
       <stop offset="0" stop-color="#fff"/><stop offset=".48" stop-color="#c7ccd3"/><stop offset="1" stop-color="#747b86"/>
     </linearGradient>
     <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#8ec2ff"/><stop offset=".5" stop-color="#0a5cff"/><stop offset="1" stop-color="#002a7a"/>
+      <stop offset="0" stop-color="#7ea8ff"/><stop offset=".5" stop-color="#1546c9"/><stop offset="1" stop-color="#04123a"/>
     </linearGradient>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>

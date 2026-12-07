@@ -10,21 +10,21 @@
   --fio-forte: rgba(255, 255, 255, 0.16);
 
   /* acento: azul puro em bloco, como pede a marca */
-  --vermelho: #0a5cff;         /* botão, ponto quadrado, card do fecho */
-  --vermelho-texto: #6aa8ff;   /* números, rótulos e palavras em azul sobre o preto */
-  --vermelho-sombra: rgba(10, 92, 255, 0.55);
-  --titulo-topo: #0a63ff;      /* PORTFÓLIO: azul que escurece para baixo */
-  --titulo-pe: #001b5e;
-  --card-topo: #0a4bd6;        /* card azul do Sobre */
-  --card-pe: #041a4d;
+  --vermelho: #1546c9;         /* botão, ponto quadrado, card do fecho */
+  --vermelho-texto: #5c86ff;   /* números, rótulos e palavras em azul sobre o preto */
+  --vermelho-sombra: rgba(21, 70, 201, 0.4);
+  --titulo-topo: #1f56d6;      /* PORTFÓLIO: azul que escurece para baixo */
+  --titulo-pe: #04123a;
+  --card-topo: #123f9e;        /* card azul do Sobre */
+  --card-pe: #061431;
 
   /* superfícies */
   --cartao: #0e121b;
   --cartao-borda: rgba(255, 255, 255, 0.1);
 
   /* ferramenta dos agentes (seleção, etiqueta de medida, placeholder) */
-  --sel: #7dd3fc;
-  --sel-etiqueta: #0a6fe0;
+  --sel: #4a86ff;
+  --sel-etiqueta: #1546c9;
   --marcador: rgba(158, 164, 178, 0.2);          /* caixa pequena (texto, botão) */
   --marcador-grande: rgba(158, 164, 178, 0.05);  /* caixa grande (foto, título, card): não acinzenta a tela */
   --marcador-quadro: rgba(128, 134, 150, 0.025);  /* o fundo de rascunho: só um tom acima do preto */
