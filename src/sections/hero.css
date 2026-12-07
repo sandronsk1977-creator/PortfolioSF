@@ -17,8 +17,8 @@
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse 34% 46% at 52% 48%, rgba(150, 24, 14, 0.26), transparent 70%),
-    radial-gradient(ellipse 70% 60% at 50% 40%, rgba(70, 12, 10, 0.18), transparent 75%);
+    radial-gradient(ellipse 34% 46% at 52% 48%, rgba(10, 92, 255, 0.3), transparent 70%),
+    radial-gradient(ellipse 70% 60% at 50% 40%, rgba(8, 35, 120, 0.22), transparent 75%);
   transition: opacity 1s var(--ease);
 }
 
@@ -62,7 +62,7 @@
 }
 .hero__titulo > span,
 .hero__titulo .letra {
-  background: linear-gradient(180deg, var(--titulo-topo) 8%, #8a1812 52%, var(--titulo-pe) 96%);
+  background: linear-gradient(180deg, var(--titulo-topo) 8%, #0044d6 52%, var(--titulo-pe) 96%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -142,7 +142,7 @@
 }
 .hero__botao svg { width: 18px; height: 18px; transition: translate 0.2s var(--ease); }
 @media (hover: hover) and (pointer: fine) {
-  html:not(.rolando) .hero__botao:hover { background-color: #ff3a2e; }
+  html:not(.rolando) .hero__botao:hover { background-color: #2f7bff; }
   html:not(.rolando) .hero__botao:hover svg { translate: 0 3px; }
 }
 .hero__local {

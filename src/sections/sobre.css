@@ -97,7 +97,7 @@
   letter-spacing: -0.035em;
   color: var(--texto);
 }
-.sobre__frase-2 { color: #ffb3a6; }
+.sobre__frase-2 { color: #a9c9ff; }
 .sobre__assina {
   margin-top: calc(26 * var(--su));
   font: 600 46px / 1 var(--mao);

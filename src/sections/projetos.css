@@ -44,7 +44,7 @@
   aspect-ratio: 16 / 10;
   overflow: hidden;
   border: 1px solid var(--fio-forte);
-  background: #161313;
+  background: #10141d;
 }
 .projeto__img img {
   width: 100%;
@@ -57,7 +57,7 @@
   top: 14px;
   left: 14px;
   padding: 8px 10px 7px;
-  background: rgba(10, 8, 8, 0.78);
+  background: rgba(6, 9, 15, 0.78);
   font: 600 12px / 1 var(--sans);
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -167,7 +167,7 @@
   place-items: center;
   width: 150px;
   height: 92px;
-  color: #8f8786;
+  color: #8792a4;
   transition: color var(--t-micro) var(--ease);
 }
 .ferramentas__trilho svg { width: 44px; height: 44px; fill: currentColor; }
@@ -221,7 +221,7 @@
   aspect-ratio: 16 / 10;
   overflow: hidden;
   border: 1px solid var(--fio-forte);
-  background: #1a1b1e;
+  background: #171c26;
   touch-action: pan-y;
   user-select: none;
 }
@@ -246,7 +246,7 @@
   position: absolute;
   top: 16px;
   padding: 8px 10px 7px;
-  background: rgba(20, 17, 17, 0.82);
+  background: rgba(12, 16, 24, 0.82);
   font: 600 12px / 1 var(--sans);
   letter-spacing: 0.04em;
   text-transform: uppercase;
