@@ -54,6 +54,7 @@ body::before {
   height: 0.62em;
   border-radius: 50%;
   background: var(--vermelho-texto);
+  box-shadow: 0 0 0.6em var(--vermelho-sombra);
 }
 
 /* Hover e foco na linguagem da marca: a seleção do editor (fio azul com as quatro alças) em volta do que é

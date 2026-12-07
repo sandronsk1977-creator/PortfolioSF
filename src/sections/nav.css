@@ -7,14 +7,14 @@
   left: 0;
   right: 0;
   border-bottom: 1px solid var(--fio);
-  background: rgba(7, 10, 18, 0.55);
+  background: rgba(11, 9, 9, 0.55);
   -webkit-backdrop-filter: blur(14px) saturate(1.2);
   backdrop-filter: blur(14px) saturate(1.2);
   transition: background-color 0.3s var(--ease);
 }
 
 .nav.rolou {
-  background: rgba(7, 10, 18, 0.82);
+  background: rgba(11, 9, 9, 0.82);
 }
 
 .nav__dentro {
@@ -40,9 +40,11 @@
   height: 36px;
   flex-shrink: 0;
   border-radius: 9px;
-  background: #04060c;
-  border: 1px solid rgba(21, 70, 201, 0.6);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+  background: #050505;
+  border: 1px solid rgba(255, 36, 36, 0.35);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.06),
+    0 0 12px rgba(255, 36, 36, 0.12);
   overflow: hidden;
 }
 
@@ -54,7 +56,7 @@
 }
 
 .marca-sf text {
-  fill: #4a86ff;
+  fill: #ff2424;
 }
 
 .nav__nome {

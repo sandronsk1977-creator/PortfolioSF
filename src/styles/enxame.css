@@ -160,7 +160,8 @@ html.monta [data-camada='titulo'].c-viva .letra { opacity: 0; }
 /* linha-guia de alinhamento que pisca quando um elemento encaixa */
 .guia {
   position: absolute;
-  background: #4a86ff;
+  background: #ff3e9a;
+  box-shadow: 0 0 6px rgba(255, 62, 154, 0.6);
 }
 
 /* fios que não são camada (linhas dos números e rodapé do hero): só aparecem quando algo dentro deles foi montado */
