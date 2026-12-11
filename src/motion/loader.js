@@ -1,6 +1,6 @@
 // Tela de carregamento: progresso curto com cara de SOC/NOC antes de liberar a montagem da página.
 // Devolve uma Promise que resolve quando o painel sai da frente — aí o enxame pode começar.
-const DURACAO = 2000; // ms de progresso (o fade de saída corre depois, no CSS)
+const DURACAO = 3000; // ms de progresso (o fade de saída corre depois, no CSS)
 const SAIDA = 560;    // ms do fade, com folga sobre a transição de .loader--fim
 
 const ETAPAS = [
