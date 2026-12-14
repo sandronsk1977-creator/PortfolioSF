@@ -23,6 +23,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
+        auditoria: resolve(import.meta.dirname, 'auditoria.html'),
       },
     },
   },

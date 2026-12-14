@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Auditoria Web & Adequação LGPD | Sandro Ferreira</title>
+    <meta name="description" content="Diagnóstico técnico preventivo para sites de PMEs: conformidade LGPD e cookies, segurança, performance e conversão. Consultoria remota por Sandro Ferreira." />
+    <meta name="theme-color" content="#0b0909" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <!-- Google Consent Mode v2 (LGPD/ANPD). Roda antes de qualquer tag do Google e nasce negando cookies.
+         Para ativar o GA4, preencha GA_ID com o Measurement ID (ex.: 'G-XXXXXXX'). Sem ID, nenhuma tag é baixada. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      (function () {
+        var CHAVE = 'sf_portfolio_consent';
+        var salvo = null;
+        try { salvo = localStorage.getItem(CHAVE); } catch (e) {}
+        var aceito = salvo === 'granted';
+        gtag('consent', 'default', {
+          'analytics_storage': aceito ? 'granted' : 'denied',
+          'ad_storage': 'denied',
+          'ad_user_data': 'denied',
+          'ad_personalization': 'denied',
+          'wait_for_update': 500
+        });
+        if (aceito) gtag('consent', 'update', { 'analytics_storage': 'granted' });
+        var GA_ID = '';
+        if (GA_ID) {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
+          document.head.appendChild(s);
+          gtag('js', new Date());
+          gtag('config', GA_ID, { 'anonymize_ip': true });
+        }
+      })();
+    </script>
+    <style>html { background: #0b0909; } html:not(.com-estilo) body { visibility: hidden; animation: mostra 0s 6s forwards; } @keyframes mostra { to { visibility: visible; } } html:not(.assentou) *, html:not(.assentou) ::before, html:not(.assentou) ::after { transition: none !important; }</style>
+    <noscript><style>body { visibility: visible !important; animation: none; }</style></noscript>
+    <script>
+      (function () {
+        var r = document.documentElement;
+        r.classList.add('js', 'pronto');
+        if (matchMedia('(hover: none)').matches) r.classList.add('toque');
+      })();
+    </script>
+  </head>
+  <body>
+    <!-- @secao icones -->
+    <!-- @secao nav -->
+    <main id="topo">
+
+      <!-- HERO -->
+      <section class="aud-hero" aria-label="Auditoria e adequação web">
+        <div class="aud-hero__grade" aria-hidden="true"></div>
+        <div class="aud-hero__glow" aria-hidden="true"></div>
+        <div class="aud-hero__dentro">
+          <p class="aud-eyebrow">
+            <span class="aud-eyebrow__dot" aria-hidden="true"></span>
+            <span class="aud-eyebrow__txt">Consultoria remota para empresas <span class="aud-eyebrow__sep">•</span> LGPD, Segurança &amp; Performance</span>
+          </p>
+          <h1 class="aud-hero__titulo">
+            <span class="aud-hero__linha">Auditoria</span>
+            <span class="aud-hero__linha aud-hero__linha--red">&amp; Adequação Web<span class="pq">.</span></span>
+          </h1>
+          <p class="aud-hero__lead">Diagnóstico técnico preventivo para sites, landing pages e portais de pequenas e médias empresas. Identificamos falhas de privacidade (LGPD), rastreamento irregular, lentidão e gargalos que fazem você perder clientes.</p>
+          <div class="aud-hero__acoes">
+            <a class="aud-btn aud-btn--prim" href="#diagnostico">
+              <span>Solicitar Diagnóstico do Meu Site</span>
+              <svg class="ico" aria-hidden="true"><use href="#u-dir"/></svg>
+            </a>
+            <p class="aud-hero__nota"><span class="ponto" aria-hidden="true"></span>Resposta em horário comercial · remoto para todo o Brasil</p>
+          </div>
+          <ul class="aud-hero__provas" aria-label="Destaques">
+            <li class="aud-prova"><span class="aud-prova__k">LGPD</span><span class="aud-prova__v">Consentimento &amp; cookies</span></li>
+            <li class="aud-prova"><span class="aud-prova__k">Segurança</span><span class="aud-prova__v">SSL, headers e exposição</span></li>
+            <li class="aud-prova"><span class="aud-prova__k">Performance</span><span class="aud-prova__v">Velocidade &amp; conversão</span></li>
+          </ul>
+        </div>
+        <div class="aud-hero__scroll" aria-hidden="true">
+          <span class="aud-hero__scroll-line"></span>
+          <span class="aud-hero__scroll-txt">scroll</span>
+        </div>
+      </section>
+
+      <!-- PILARES -->
+      <section class="secao aud-pilares" id="pilares" aria-labelledby="pilares-titulo">
+        <div class="secao__dentro">
+          <span class="secao__rotulo">01 / O que é avaliado</span>
+          <div class="aud-secao-topo">
+            <h2 class="titulo-cond aud-titulo" id="pilares-titulo">Os 3 pilares<br />da avaliação<span class="pq">.</span></h2>
+            <p class="aud-secao-lead">Um raio-X objetivo do que pode gerar risco jurídico, perda de confiança ou desperdício de tráfego pago.</p>
+          </div>
+          <div class="aud-grid">
+            <article class="aud-card">
+              <div class="aud-card__topo">
+                <span class="aud-card__num">01</span>
+                <span class="aud-card__ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 6v5c0 5.25-3.4 7.9-8 10-4.6-2.1-8-4.75-8-10V6l8-3Z"/><path d="m9 12 2 2 4-5"/></svg>
+                </span>
+              </div>
+              <p class="aud-card__tag">LGPD &amp; Cookies</p>
+              <h3 class="aud-card__titulo">Conformidade LGPD &amp; Cookies</h3>
+              <p class="aud-card__texto">Mapeamento de pixels (Meta, TikTok, Google Ads/GA4), implementação de banner de consentimento (<em>Consent Mode v2</em>) e adequação da Política de Privacidade conforme o Guia da ANPD.</p>
+              <ul class="aud-card__lista">
+                <li>Inventário de scripts e rastreadores</li>
+                <li>Consent Mode v2 antes das tags</li>
+                <li>Política clara e acessível</li>
+              </ul>
+            </article>
+
+            <article class="aud-card">
+              <div class="aud-card__topo">
+                <span class="aud-card__num">02</span>
+                <span class="aud-card__ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="1.5"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/><circle cx="12" cy="15" r="1" fill="currentColor" stroke="none"/></svg>
+                </span>
+              </div>
+              <p class="aud-card__tag">Segurança &amp; Disponibilidade</p>
+              <h3 class="aud-card__titulo">Segurança &amp; Disponibilidade</h3>
+              <p class="aud-card__texto">Verificação de certificados SSL/TLS, exposição de arquivos ou diretórios sensíveis, headers de segurança e integridade de formulários.</p>
+              <ul class="aud-card__lista">
+                <li>HTTPS/SSL e configuração TLS</li>
+                <li>Headers e superfícies expostas</li>
+                <li>Formulários e pontos de contato</li>
+              </ul>
+            </article>
+
+            <article class="aud-card">
+              <div class="aud-card__topo">
+                <span class="aud-card__num">03</span>
+                <span class="aud-card__ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M7 16V9"/><path d="M12 16V5"/><path d="M17 16v-7"/><path d="m7 9 5-4 5 4"/></svg>
+                </span>
+              </div>
+              <p class="aud-card__tag">Performance &amp; Conversão</p>
+              <h3 class="aud-card__titulo">Performance &amp; Conversão</h3>
+              <p class="aud-card__texto">Análise de peso de mídia (imagens/vídeos), velocidade de carregamento mobile, links quebrados e validação de fluxos de contato (WhatsApp e formulários).</p>
+              <ul class="aud-card__lista">
+                <li>Peso de imagens e mídia</li>
+                <li>Velocidade no mobile</li>
+                <li>Links e funis de contato</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROCESSO -->
+      <section class="secao aud-processo" id="processo" aria-labelledby="processo-titulo">
+        <div class="secao__dentro">
+          <span class="secao__rotulo">02 / Como funciona</span>
+          <div class="aud-secao-topo">
+            <h2 class="titulo-cond aud-titulo" id="processo-titulo">Modelo de entrega<br />em 3 etapas<span class="pq">.</span></h2>
+            <p class="aud-secao-lead">Do diagnóstico à correção, com linguagem clara para o dono do negócio e evidência técnica para quem executa.</p>
+          </div>
+          <ol class="aud-etapas">
+            <li class="aud-etapa">
+              <div class="aud-etapa__marca" aria-hidden="true">
+                <span class="aud-etapa__num">01</span>
+                <span class="aud-etapa__linha"></span>
+              </div>
+              <div class="aud-etapa__corpo">
+                <p class="aud-etapa__tag">Diagnóstico</p>
+                <h3 class="aud-etapa__titulo">Raio-X Técnico <span class="aud-etapa__leve">(Parecer Executivo)</span></h3>
+                <p class="aud-etapa__texto">Inspeção completa do site no ar e entrega de relatório em PDF com diagnóstico claro, nível de risco e plano de correção.</p>
+              </div>
+            </li>
+            <li class="aud-etapa">
+              <div class="aud-etapa__marca" aria-hidden="true">
+                <span class="aud-etapa__num">02</span>
+                <span class="aud-etapa__linha"></span>
+              </div>
+              <div class="aud-etapa__corpo">
+                <p class="aud-etapa__tag">Implementação</p>
+                <h3 class="aud-etapa__titulo">Adequação Pontual</h3>
+                <p class="aud-etapa__texto">Implementação técnica das correções necessárias (banner de cookies, otimização de imagens, ajustes de segurança e privacidade).</p>
+              </div>
+            </li>
+            <li class="aud-etapa">
+              <div class="aud-etapa__marca" aria-hidden="true">
+                <span class="aud-etapa__num">03</span>
+              </div>
+              <div class="aud-etapa__corpo">
+                <p class="aud-etapa__tag">Opcional</p>
+                <h3 class="aud-etapa__titulo">Assessoria Contínua</h3>
+                <p class="aud-etapa__texto">Monitoramento mensal de disponibilidade (uptime), backups, revisão periódica de rastreadores e suporte técnico remoto.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- CONTATO / DIAGNÓSTICO -->
+      <section class="secao aud-cta" id="diagnostico" aria-labelledby="diagnostico-titulo">
+        <div class="secao__dentro aud-cta__grade">
+          <div class="aud-cta__copy">
+            <span class="secao__rotulo">03 / Solicitar diagnóstico</span>
+            <h2 class="titulo-cond aud-titulo" id="diagnostico-titulo">Descubra o que<br />o seu site <span class="vermelho">expõe.</span></h2>
+            <p class="aud-cta__texto">Informe a URL e o seu contato. Eu faço uma análise inicial e retorno com o próximo passo ideal para o seu caso — sem compromisso.</p>
+            <div class="aud-cta__canais">
+              <a class="aud-canal" href="https://wa.me/5562984498565?text=Ol%C3%A1%20Sandro%2C%20gostaria%20de%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica%20para%20o%20site%20da%20minha%20empresa." target="_blank" rel="noopener">
+                <span class="anel" aria-hidden="true"><svg class="ico"><use href="#u-zap"/></svg></span>
+                <span class="aud-canal__txt"><span>WhatsApp direto</span><strong>Resposta rápida</strong></span>
+                <svg class="ico aud-canal__seta" aria-hidden="true"><use href="#u-ne"/></svg>
+              </a>
+              <a class="aud-canal" href="mailto:sandro.nsk1977@gmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica%20do%20site&body=Ol%C3%A1%20Sandro%2C%0A%0AGostaria%20de%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica%20para%20o%20site%20da%20minha%20empresa.%0A%0AURL%20do%20site%3A%20%0AWhatsApp%2FE-mail%3A%20%0A">
+                <span class="anel" aria-hidden="true"><svg class="ico"><use href="#u-email"/></svg></span>
+                <span class="aud-canal__txt"><span>E-mail</span><strong>sandro.nsk1977@gmail.com</strong></span>
+                <svg class="ico aud-canal__seta" aria-hidden="true"><use href="#u-ne"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="aud-form-wrap">
+            <form class="aud-form" id="form-diagnostico">
+              <div class="aud-form__cab">
+                <span class="aud-form__tag">Solicitação</span>
+                <h3 class="aud-form__titulo">Avaliação técnica do site</h3>
+                <p class="aud-form__sub">Leva menos de 1 minuto. O envio abre seu WhatsApp com a mensagem pronta.</p>
+              </div>
+              <label class="aud-campo">
+                <span class="aud-campo__rotulo">URL do site</span>
+                <input class="aud-campo__input" type="url" name="url" placeholder="https://suaempresa.com.br" autocomplete="url" required />
+              </label>
+              <label class="aud-campo">
+                <span class="aud-campo__rotulo">Seu WhatsApp ou e-mail</span>
+                <input class="aud-campo__input" type="text" name="contato" placeholder="(62) 9 0000-0000 ou voce@empresa.com" autocomplete="email" required />
+              </label>
+              <label class="aud-campo">
+                <span class="aud-campo__rotulo">O que você quer avaliar? <span class="aud-campo__op">(opcional)</span></span>
+                <textarea class="aud-campo__input aud-campo__input--area" name="mensagem" rows="3" placeholder="Ex.: cookies/LGPD, lentidão no celular, formulário que não chega..."></textarea>
+              </label>
+              <button class="aud-btn aud-btn--prim aud-btn--full" type="submit">
+                <span>Solicitar avaliação no WhatsApp</span>
+                <svg class="ico" aria-hidden="true"><use href="#u-zap"/></svg>
+              </button>
+              <p class="aud-form__nota">Seus dados são usados apenas para retorno comercial/profissional. <button class="aud-form__link" type="button" data-privacidade>Privacidade &amp; Cookies</button>.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="aud-rodape">
+      <div class="aud-rodape__dentro">
+        <a class="rodape__marca sel" href="./index.html#topo">SANDRO<span class="pq">.</span>FERREIRA</a>
+        <div class="rodape__nota">
+          <p class="rodape__texto">© 2026 Transformando dados em soluções.</p>
+          <button class="rodape__privacidade" type="button" data-privacidade aria-haspopup="dialog">Privacidade &amp; Cookies</button>
+        </div>
+        <ul class="rodape__links">
+          <li><a class="sel" href="https://github.com/sandronsk1977-creator/" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ico" aria-hidden="true"><use href="#u-github"/></svg></a></li>
+          <li><a class="sel" href="https://www.linkedin.com/in/sf-cyber-academia-digital-8725b9443/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ico" aria-hidden="true"><use href="#u-linkedin"/></svg></a></li>
+          <li><a class="sel" href="https://wa.me/5562984498565?text=Ol%C3%A1%20Sandro%2C%20gostaria%20de%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica%20para%20o%20site%20da%20minha%20empresa." target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico" aria-hidden="true"><use href="#u-zap"/></svg></a></li>
+          <li><a class="sel" href="#topo" aria-label="Voltar ao topo"><svg class="ico" aria-hidden="true"><use href="#u-topo"/></svg></a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <dialog class="privacidade" data-privacidade-dialog aria-labelledby="privacidade-titulo">
+      <div class="privacidade__topo">
+        <span class="privacidade__rotulo">Privacidade · LGPD</span>
+        <button class="privacidade__fechar" type="button" data-fechar-privacidade aria-label="Fechar aviso de privacidade">×</button>
+      </div>
+      <h2 class="privacidade__titulo" id="privacidade-titulo">Privacidade &amp; Cookies</h2>
+      <p class="privacidade__texto">Transparência curta e direta sobre o que este site faz com os seus dados.</p>
+      <ul class="privacidade__lista">
+        <li><strong>Contato</strong>Os dados enviados no contato (nome, e-mail e descrição do projeto) são usados exclusivamente para retorno comercial/profissional.</li>
+        <li><strong>Cookies analíticos</strong>O Google Analytics 4 só é ativado mediante consentimento expresso do visitante.</li>
+      </ul>
+      <p class="privacidade__texto">Você pode revisar ou retirar o consentimento a qualquer momento.</p>
+      <div class="privacidade__acoes">
+        <button class="privacidade__btn" type="button" data-revisar-cookies>Revisar cookies</button>
+        <button class="privacidade__btn privacidade__btn--leve" type="button" data-fechar-privacidade>Fechar</button>
+      </div>
+    </dialog>
+    <p class="sr-only" aria-live="polite" data-aviso></p>
+
+    <script type="module" src="/src/auditoria.js"></script>
+  </body>
+</html>

@@ -137,7 +137,7 @@ function formulario(form) {
     e.preventDefault();
     const d = new FormData(form);
     const corpo = `Nome: ${d.get('nome')}\nE-mail: ${d.get('email')}\n\nO que se repete:\n${d.get('tarefa')}`;
-    location.href = `mailto:sandro.ferreirafg@outlook.com?subject=${encodeURIComponent('Contato pelo portfólio')}&body=${encodeURIComponent(corpo)}`;
+    location.href = `mailto:sandro.nsk1977@gmail.com?subject=${encodeURIComponent('Contato pelo portfólio')}&body=${encodeURIComponent(corpo)}`;
   });
 }
 

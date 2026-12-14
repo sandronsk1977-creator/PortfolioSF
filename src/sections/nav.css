@@ -67,7 +67,7 @@
 
 .nav__links {
   display: flex;
-  gap: 40px;
+  gap: clamp(18px, 2.4vw, 40px);
 }
 
 .nav__links a {
