@@ -105,11 +105,16 @@
 }
 
 /* mini-câmera de monitoramento ao lado de "Projetos": a lente varre para os lados */
+.nav__link--cam {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
 .nav__cam {
   width: 19px;
   height: 19px;
-  margin-left: 7px;
-  vertical-align: -4px;
+  flex: none;
   overflow: visible;
   fill: none;
   stroke: currentColor;
