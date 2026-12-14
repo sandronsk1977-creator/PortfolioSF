@@ -29,7 +29,7 @@
   font: 600 calc(22 * var(--su)) / 1.2 var(--sans);
   letter-spacing: -0.035em;
 }
-.sanfona__quem strong.sanfona__destaque { color: var(--vermelho-texto); }
+.sanfona__quem strong.sanfona__destaque { color: var(--vermelho-texto); white-space: nowrap; }
 .sanfona__quem .pulso {
   display: inline-block;
   color: var(--vermelho-texto);
