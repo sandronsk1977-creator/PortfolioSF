@@ -104,48 +104,6 @@
   scale: 1;
 }
 
-/* mini-câmera de monitoramento ao lado de "Projetos": a lente varre para os lados */
-.nav__link--cam {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  white-space: nowrap;
-}
-.nav__cam {
-  width: 19px;
-  height: 19px;
-  flex: none;
-  overflow: visible;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.35;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.nav__cam-monte { fill: currentColor; stroke: none; }
-.nav__cam-lente {
-  fill: var(--vermelho-texto);
-  stroke: none;
-  filter: drop-shadow(0 0 3px var(--vermelho-sombra));
-  animation: nav-cam-rec 1.6s ease-in-out infinite;
-}
-.nav__cam-pan {
-  transform-box: view-box;
-  transform-origin: 5px 8px;
-  animation: nav-cam-pan 3.4s ease-in-out infinite;
-}
-@keyframes nav-cam-pan {
-  0%, 100% { transform: rotate(-11deg); }
-  50% { transform: rotate(11deg); }
-}
-@keyframes nav-cam-rec {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.35; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .nav__cam-pan, .nav__cam-lente { animation: none; }
-}
-
 @media (hover: hover) and (pointer: fine) {
   html:not(.rolando) .nav__links a:hover {
     color: var(--texto);
