@@ -1,6 +1,7 @@
 <!-- 04 Contato: o fecho. Título e chamada à esquerda, canais no meio, o card inclinado do replay à direita (o play monta
      a página de novo; sem os agentes, SEM_AGENTES no index.html, o card fala do site sob medida e a seta leva aos
-     projetos: os data-com-agentes saem e os data-sem-agentes entram, contato.css); embaixo, o formulário em sanfona e o rodapé. Quando termina de montar (data-fecho), os agentes
+     projetos: os data-com-agentes saem e os data-sem-agentes entram, contato.css); embaixo, a chamada para o WhatsApp
+     e o rodapé, com o aviso de privacidade em <dialog>. Quando termina de montar (data-fecho), os agentes
      entram numa fila que passeia solta pela tela, longe da copy. -->
 <section class="secao contato" id="contato" data-montagem="contato" data-reforco="1" data-fecho>
   <div class="contato__quadro" data-camada="quadro" aria-hidden="true"></div>
@@ -40,26 +41,40 @@
       </figure>
     </div>
 
-    <details class="form">
-      <summary class="form__cab"><span data-camada="texto">Me conta do seu projeto</span><i class="sanfona__sinal" aria-hidden="true"></i></summary>
-      <form class="form__corpo" action="mailto:sandro.ferreirafg@outlook.com" method="post" enctype="text/plain">
-        <label><span>Nome</span><input name="nome" type="text" autocomplete="name" required /></label>
-        <label><span>E-mail</span><input name="email" type="email" autocomplete="email" required /></label>
-        <label class="form__largo"><span>O que você precisa resolver?</span><textarea name="mensagem" rows="3" required></textarea></label>
-        <button class="form__enviar" type="submit">Mandar <svg class="ico" aria-hidden="true"><use href="#u-dir"/></svg></button>
-      </form>
-    </details>
+    <a class="form form--zap" href="https://wa.me/5562984498565?text=Ol%C3%A1%20Sandro%2C%20vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">
+      <span class="form__cab"><span data-camada="texto">Me conta do seu projeto</span><svg class="ico form__seta" aria-hidden="true"><use href="#u-ne"/></svg></span>
+    </a>
   </div>
 
   <footer class="rodape">
     <a class="rodape__marca sel" href="#topo" data-camada="texto">SANDRO<span class="pq">.</span>FERREIRA</a>
-    <p class="rodape__texto" data-camada="texto">© 2026 Transformando dados em soluções.</p>
+    <div class="rodape__nota">
+      <p class="rodape__texto" data-camada="texto">© 2026 Transformando dados em soluções.</p>
+      <button class="rodape__privacidade" type="button" data-privacidade data-camada="texto" aria-haspopup="dialog">Privacidade &amp; Cookies</button>
+    </div>
     <ul class="rodape__links">
       <li><a class="sel" href="https://github.com/sandronsk1977-creator/" target="_blank" rel="noopener" aria-label="GitHub" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-github"/></svg></a></li>
       <li><a class="sel" href="https://www.linkedin.com/in/sf-cyber-academia-digital-8725b9443/" target="_blank" rel="noopener" aria-label="LinkedIn" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-linkedin"/></svg></a></li>
-      <li><a class="sel" href="https://wa.me/5562999693469?text=Ol%C3%A1%20Sandro%2C%20vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener" aria-label="WhatsApp" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-zap"/></svg></a></li>
+      <li><a class="sel" href="https://wa.me/5562984498565?text=Ol%C3%A1%20Sandro%2C%20vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener" aria-label="WhatsApp" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-zap"/></svg></a></li>
       <li><a class="sel" href="#topo" aria-label="Voltar ao topo" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-topo"/></svg></a></li>
     </ul>
   </footer>
+  <dialog class="privacidade" data-privacidade-dialog aria-labelledby="privacidade-titulo">
+    <div class="privacidade__topo">
+      <span class="privacidade__rotulo">Privacidade · LGPD</span>
+      <button class="privacidade__fechar" type="button" data-fechar-privacidade aria-label="Fechar aviso de privacidade">×</button>
+    </div>
+    <h2 class="privacidade__titulo" id="privacidade-titulo">Privacidade &amp; Cookies</h2>
+    <p class="privacidade__texto">Transparência curta e direta sobre o que este site faz com os seus dados.</p>
+    <ul class="privacidade__lista">
+      <li><strong>Contato</strong>Os dados enviados no contato (nome, e-mail e descrição do projeto) são usados exclusivamente para retorno comercial/profissional.</li>
+      <li><strong>Cookies analíticos</strong>O Google Analytics 4 só é ativado mediante consentimento expresso do visitante.</li>
+    </ul>
+    <p class="privacidade__texto">Você pode revisar ou retirar o consentimento a qualquer momento.</p>
+    <div class="privacidade__acoes">
+      <button class="privacidade__btn" type="button" data-revisar-cookies>Revisar cookies</button>
+      <button class="privacidade__btn privacidade__btn--leve" type="button" data-fechar-privacidade>Fechar</button>
+    </div>
+  </dialog>
   <p class="sr-only" aria-live="polite" data-aviso></p>
 </section>

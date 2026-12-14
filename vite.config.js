@@ -23,7 +23,6 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
-        painel: resolve(import.meta.dirname, 'painel.html'),
       },
     },
   },

@@ -7,6 +7,35 @@
     <meta name="description" content="Portfólio de Sandro Ferreira. Infraestrutura de TI, monitoramento com Zabbix e Grafana, Redes, Cibersegurança e Automação com IA." />
     <meta name="theme-color" content="#0b0909" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <!-- Google Consent Mode v2 (LGPD/ANPD). Roda antes de qualquer tag do Google e nasce negando cookies.
+         Para ativar o GA4, preencha GA_ID com o Measurement ID (ex.: 'G-XXXXXXX'). Sem ID, nenhuma tag é baixada. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      (function () {
+        var CHAVE = 'sf_portfolio_consent';
+        var salvo = null;
+        try { salvo = localStorage.getItem(CHAVE); } catch (e) {}
+        var aceito = salvo === 'granted';
+        gtag('consent', 'default', {
+          'analytics_storage': aceito ? 'granted' : 'denied',
+          'ad_storage': 'denied',
+          'ad_user_data': 'denied',
+          'ad_personalization': 'denied',
+          'wait_for_update': 500
+        });
+        if (aceito) gtag('consent', 'update', { 'analytics_storage': 'granted' });
+        var GA_ID = '';
+        if (GA_ID) {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
+          document.head.appendChild(s);
+          gtag('js', new Date());
+          gtag('config', GA_ID, { 'anonymize_ip': true });
+        }
+      })();
+    </script>
     <!-- no dev do Vite o CSS entra pelo JS: o body espera escondido até src/estilo.js (ou 6 s, se algo falhar), e nada
          transiciona do estilo padrão do navegador para o da página -->
     <style>html { background: #0b0909; } html:not(.com-estilo) body { visibility: hidden; animation: mostra 0s 6s forwards; } @keyframes mostra { to { visibility: visible; } } html:not(.assentou) *, html:not(.assentou) ::before, html:not(.assentou) ::after { transition: none !important; }</style>
