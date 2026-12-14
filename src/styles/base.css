@@ -5,6 +5,31 @@ html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
+/* barra de rolagem: trilha da cor da página, polegar vermelho sangue com brilho neon.
+   No Chrome/Edge/Safari os pseudo-elementos abaixo valem; no Firefox, que não os entende,
+   o @supports garante a mesma paleta pelas propriedades padrão. */
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track {
+  background: var(--pagina);
+  border-left: 1px solid rgba(255, 255, 255, 0.05);
+}
+::-webkit-scrollbar-thumb {
+  border: 2px solid var(--pagina);
+  border-radius: 8px;
+  background: linear-gradient(180deg, #ff3a2e 0%, var(--vermelho) 45%, #8a1812 100%);
+  box-shadow: 0 0 8px var(--vermelho-sombra), inset 0 0 6px rgba(255, 70, 55, 0.55);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #ff5145 0%, #ff3a2e 50%, #a81d15 100%);
+  box-shadow: 0 0 12px rgba(255, 46, 30, 0.7), inset 0 0 8px rgba(255, 90, 75, 0.7);
+}
+::-webkit-scrollbar-corner { background: var(--pagina); }
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-color: var(--vermelho) var(--pagina);
+    scrollbar-width: thin;
+  }
+}
 body {
   position: relative;          /* o palco dos agentes cobre o body inteiro */
   margin: 0;
