@@ -71,6 +71,25 @@
   font: 400 clamp(16px, 1.7vw, 20px) / 1.7 var(--sans);
   color: var(--texto-2);
 }
+/* "LGPD" em vermelho sangue com neon pulsante */
+.aud-lgpd {
+  display: inline-block;
+  color: var(--vermelho-texto);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-shadow: 0 0 8px rgba(255, 46, 30, 0.7), 0 0 18px rgba(255, 46, 30, 0.35);
+  animation: aud-lgpd-neon 1.9s ease-in-out infinite;
+}
+@keyframes aud-lgpd-neon {
+  0%, 100% {
+    opacity: 1;
+    text-shadow: 0 0 8px rgba(255, 46, 30, 0.7), 0 0 18px rgba(255, 46, 30, 0.35);
+  }
+  50% {
+    opacity: 0.72;
+    text-shadow: 0 0 2px rgba(255, 46, 30, 0.25), 0 0 6px rgba(255, 46, 30, 0.15);
+  }
+}
 .aud-hero__acoes {
   display: flex;
   align-items: center;
@@ -472,6 +491,6 @@
   .aud-rodape__dentro { flex-direction: column; align-items: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .aud-eyebrow__dot { animation: none; }
+  .aud-eyebrow__dot, .aud-lgpd { animation: none; }
   .aud-btn, .aud-canal__seta, .aud-campo__input { transition: none; }
 }
