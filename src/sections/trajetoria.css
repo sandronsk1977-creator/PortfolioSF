@@ -29,6 +29,17 @@
   font: 600 calc(22 * var(--su)) / 1.2 var(--sans);
   letter-spacing: -0.035em;
 }
+.sanfona__quem strong.sanfona__destaque { color: var(--vermelho-texto); }
+.sanfona__quem .pulso {
+  display: inline-block;
+  color: var(--vermelho-texto);
+  animation: pulso-txt 1.8s ease-in-out infinite;
+  text-shadow: 0 0 10px var(--vermelho-sombra);
+}
+@keyframes pulso-txt {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .35; transform: scale(0.85); text-shadow: 0 0 2px transparent; }
+}
 .sanfona__quem span { display: block; margin-top: 6px; font: 400 15px / 1.3 var(--sans); color: var(--texto-2); }
 .sanfona__sinal { position: relative; justify-self: end; width: 18px; height: 18px; }
 .sanfona__sinal::before,
@@ -58,6 +69,7 @@
 @keyframes entra { from { opacity: 0; translate: 0 -6px; } }
 @media (hover: hover) and (pointer: fine) {
   html:not(.rolando) .sanfona__cab:hover .sanfona__quem strong { color: var(--branco); }
+  html:not(.rolando) .sanfona__cab:hover .sanfona__quem strong.sanfona__destaque { color: var(--vermelho-texto); }
   html:not(.rolando) .sanfona__cab:hover .sanfona__ano { color: var(--texto); }
 }
 .sanfona__cab:focus-visible { outline-offset: -2px; }
